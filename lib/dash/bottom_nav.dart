@@ -29,26 +29,26 @@ class _PlantCollectionScreenState
 
       body: _screens[_currentIndex],
 
-      floatingActionButtonLocation:
-          FloatingActionButtonLocation.centerFloat,
+      // floatingActionButtonLocation:
+      //     FloatingActionButtonLocation.centerFloat,
 
-      floatingActionButton: _currentIndex == 0
-          ? FloatingActionButton.extended(
-              onPressed: () {
-                Navigator.push(
-                  context,
-                  MaterialPageRoute(
-                      builder: (context) => const AddPlantScreen()),
-                );
-              },
-              backgroundColor: const Color(0xFF1B7A52),
-              shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(30)),
-              icon: const Icon(Icons.add, color: Colors.white),
-              label: const Text('Add New Plant',
-                  style: TextStyle(color: Colors.white)),
-            )
-          : null,
+      // floatingActionButton: _currentIndex == 0
+      //     ? FloatingActionButton.extended(
+      //         onPressed: () {
+      //           Navigator.push(
+      //             context,
+      //             MaterialPageRoute(
+      //                 builder: (context) => const AddPlantScreen()),
+      //           );
+      //         },
+      //         backgroundColor: const Color(0xFF1B7A52),
+      //         shape: RoundedRectangleBorder(
+      //             borderRadius: BorderRadius.circular(30)),
+      //         icon: const Icon(Icons.add, color: Colors.white),
+      //         label: const Text('Add New Plant',
+      //             style: TextStyle(color: Colors.white)),
+      //       )
+      //     : null,
 
       bottomNavigationBar: BottomNavigationBar(
         selectedItemColor: const Color(0xFF1B7A52),

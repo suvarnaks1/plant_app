@@ -38,19 +38,19 @@ class PlantCollectionScreen extends StatelessWidget {
                   return const PlantCard();
                 },
               ),
-              const SizedBox(height: 100),
+            //  const SizedBox(height: 100),
             ],
           ),
         ),
       ),
-      floatingActionButtonLocation: FloatingActionButtonLocation.centerFloat,
-      floatingActionButton: FloatingActionButton.extended(
-        onPressed: () {},
-        backgroundColor: const Color(0xFF1B7A52),
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
-        icon: const Icon(Icons.add, color: Colors.white),
-        label: const Text('Add New Plant', style: TextStyle(color: Colors.white)),
-      ),
+      // floatingActionButtonLocation: FloatingActionButtonLocation.centerFloat,
+      // floatingActionButton: FloatingActionButton.extended(
+      //   onPressed: () {},
+      //   backgroundColor: const Color(0xFF1B7A52),
+      //   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
+      //   icon: const Icon(Icons.add, color: Colors.white),
+      //   label: const Text('Add New Plant', style: TextStyle(color: Colors.white)),
+      // ),
   
     );
   }

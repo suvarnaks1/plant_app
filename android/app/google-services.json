@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "414347482937",
+    "project_id": "plantapp-bfc71",
+    "storage_bucket": "plantapp-bfc71.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:414347482937:android:aa571fadcd5ff96a743ae8",
+        "android_client_info": {
+          "package_name": "com.example.astro_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRy7nQ1nN0qqbqS-XnK9mpcuXQYy9wlrY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
